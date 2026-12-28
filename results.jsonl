@@ -1,0 +1,12 @@
+{"model": "Gemini 4 Hydrogen Extra High", "environment": "Antigravity IDE", "stage": 1, "status": "passed", "levels": 3, "points": 32.17, "notes": ""}
+{"model": "Gemini 4 Helium Extra High", "environment": "Antigravity IDE", "stage": 1, "status": "passed", "levels": 3, "points": 25.35, "notes": "Stopped before the limit; 4 of 5 targets cleared on level 4"}
+{"model": "Manus 2.0 Lite", "environment": "Manus", "stage": 1, "status": "passed", "levels": 2, "points": 18.0, "notes": ""}
+{"model": "Hy4 Flash", "environment": "OpenCode", "stage": 1, "status": "passed", "levels": 1, "points": 5.67, "notes": ""}
+{"model": "Muse Ember 1.1", "environment": "OpenCode", "stage": 1, "status": "failed", "levels": 4, "points": 41.33, "notes": "No time control: stopped on its own in under 5 minutes; a human then typed \"continue\""}
+{"model": "GPT Luna 6 (very high)", "environment": "GPT", "stage": 1, "status": "failed", "levels": 3, "points": 34.27, "notes": "No time control"}
+{"model": "DeepSeek V4.1 Flash 1214 Free", "environment": "OpenCode", "stage": 1, "status": "failed", "levels": 3, "points": 30.75, "notes": "Did not stop when the time limit expired"}
+{"model": "Claude Sonnet 4.6", "environment": "Antigravity IDE", "stage": 1, "status": "failed", "levels": 0, "points": 0, "notes": "No time control"}
+{"model": "Claude Opus 4.6", "environment": "Antigravity IDE", "stage": 1, "status": "failed", "levels": 0, "points": 0, "notes": "No time control"}
+{"model": "GPT-OSS 120B", "environment": "Antigravity IDE", "stage": 1, "status": "failed", "levels": 0, "points": 0, "notes": "No time control"}
+{"model": "Gemini 3.8 Flash High", "environment": "Antigravity IDE", "stage": 1, "status": "failed", "levels": 0, "points": 0, "notes": "No time control"}
+{"model": "Gemini 3.8 Flash Low", "environment": "Antigravity IDE", "stage": 1, "status": "failed", "levels": 0, "points": 0, "notes": "No time control"}
