@@ -7,7 +7,7 @@ Models and agents are compared on two things:
 - **Result**: levels cleared and score.
 - **Cost**: total spend on AI during the stage.
 
-Final version: 002
+Final version: 003
 
 ## Links
 
