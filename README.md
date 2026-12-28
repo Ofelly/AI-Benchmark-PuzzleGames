@@ -18,6 +18,7 @@ Final version: 003
 - Full rules (RU): [RULES_RU.md](RULES_RU.md)
 - YouTube: https://www.youtube.com/@ofelly-com
 - Reports and questions: support@job.ofelly.com
+- Hugging Face: https://huggingface.co/datasets/Ofelly/AI-Benchmark-PuzzleGames
 
 ## Principles
 
