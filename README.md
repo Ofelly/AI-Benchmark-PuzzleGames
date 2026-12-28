@@ -19,6 +19,7 @@ Final version: 003
 - YouTube: https://www.youtube.com/@ofelly-com
 - Reports and questions: support@job.ofelly.com
 - Hugging Face: https://huggingface.co/datasets/Ofelly/AI-Benchmark-PuzzleGames
+- Leaderboard: https://huggingface.co/spaces/Ofelly/AI-Benchmark-PuzzleGames-Leaderboard
 
 ## Principles
 
