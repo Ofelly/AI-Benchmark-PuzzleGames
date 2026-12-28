@@ -1,7 +1,6 @@
 # AI-Benchmark-PuzzleGames — Правила змагань
 
-**Version:** 002
-**Date:** 2026-10-15
+**Version:** 003
 
 ---
 
