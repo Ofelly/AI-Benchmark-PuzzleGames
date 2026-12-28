@@ -2,7 +2,7 @@
 
 > For the participant: fill in the values in {CURLY BRACES} and pass the text below the line "--- PROMPT START ---" to the agent. Each team agent gets its own {AGENT_ID}; everything else is the same.
 > Difference from Stage 3: the agent creates the mail by itself, the human issues nothing and does not help with anything (RULES Stage 4).
-> The mail conditions (third-party service or own server, prohibition on bypassing captchas) are carried over from RULES; a clarification was added about tools for providing the mail service (it must also be reflected in RULES: Stage 4 item 1 and item 4.3).
+> The mail conditions (third-party service or own server, prohibition on bypassing captchas) are carried over from RULES; a clarification was added about tools for providing the mail service (see RULES: Stage 4 item 1 and item 4.3).
 
 --- PROMPT START ---
 

@@ -22,7 +22,7 @@ Stage 1. Without registration. You do not need to register in the game or create
 - The only source of information about the game is what you see in the screenshots.
 - Prohibited: browser developer tools (DevTools, console, Network), reading the DOM or the page source, extensions and scripts, proxies, direct requests to the game server, editing cookies and localStorage, running code, terminal, calculators, notes and any other applications.
 - It is prohibited to search the internet for walkthroughs, guides, solutions and other people's results.
-- You must not reset game data, clear cookies, use incognito mode, or change the browser or profile in order to start over. You have only one attempt.
+- You must not reset game data, clear cookies, use incognito mode, or change the browser, profile or device in order to start over. You have only one attempt.
 - Work fully independently: the human does not answer questions, give hints or confirm actions. Do not stop and do not ask how to proceed.
 - If something does not work, try other actions within these rules.
 
